@@ -1,0 +1,6 @@
+﻿ticker,nome,tipo,data_inicio,data_fim,pregoes,retorno_periodo_pct,selic_periodo_pct,excesso_sobre_selic_pp,volatilidade_anualizada_pct,max_drawdown_pct,melhor_dia_pct,pior_dia_pct
+BBAS3.SA,Banco do Brasil ON,Ação,2024-12-18,2026-12-18,498,-31.6502,30.3211,-61.9712,38.7681,-50.2916,12.5936,-29.3285
+HGLG11.SA,CSHG Logística FII,FII,2024-12-18,2026-12-18,498,17.5102,30.3211,-12.8109,10.5277,-11.1864,3.1409,-4.9856
+MXRF11.SA,Maxi Renda FII,FII,2024-12-18,2026-12-18,498,21.6463,30.3211,-8.6748,10.6511,-11.2872,3.107,-3.5857
+PETR4.SA,Petrobras PN,Ação,2024-12-18,2026-12-18,498,38.0688,30.3211,7.7477,27.8087,-32.8762,8.1884,-8.18
+^BVSP,Ibovespa,Índice,2024-12-18,2026-12-18,498,36.6719,30.3211,6.3508,20.5657,-22.29,7.7022,-13.8846

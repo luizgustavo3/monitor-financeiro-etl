@@ -1,0 +1,6 @@
+﻿id_ativo,ticker,nome,tipo
+1,PETR4.SA,Petrobras PN,Ação
+2,BBAS3.SA,Banco do Brasil ON,Ação
+3,HGLG11.SA,CSHG Logística FII,FII
+4,MXRF11.SA,Maxi Renda FII,FII
+5,^BVSP,Ibovespa,Índice
